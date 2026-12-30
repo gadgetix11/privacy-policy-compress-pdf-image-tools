@@ -1,83 +1,340 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Compress PDF & Image Tools</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 24px;
-            background-color: #f9fbfd;
-        }
-        .container {
-            background: #ffffff;
-            padding: 36px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-            border: 1px solid #e2e8f0;
-        }
-        h1 { color: #0f172a; border-bottom: 2px solid #0284c7; padding-bottom: 12px; margin-top: 0; }
-        h2 { color: #0369a1; margin-top: 28px; }
-        p, li { color: #475569; font-size: 15px; }
-        ul { padding-left: 20px; }
-        .date { font-size: 0.9em; color: #64748b; margin-bottom: 24px; }
-        .highlight { background-color: #f0f9ff; border-left: 4px solid #0284c7; padding: 12px 16px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        a { color: #0284c7; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Compress PDF &amp; Image Tools</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #182230;
+      --muted: #4f5e71;
+      --border: #e4e9f0;
+      --primary: #2563eb;
+      --green-bg: #ecfdf5;
+      --green-border: #a7f3d0;
+      --green-text: #065f46;
+      --badge-bg: #eff6ff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --border: #334155;
+        --primary: #60a5fa;
+        --green-bg: rgba(6, 78, 59, 0.35);
+        --green-border: rgba(16, 185, 129, 0.35);
+        --green-text: #6ee7b7;
+        --badge-bg: rgba(37, 99, 235, 0.18);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    .highlight {
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      color: var(--green-text);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+
+    .highlight strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 10px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: var(--badge-bg);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 10px;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
 </head>
 <body>
-<div class="container">
-    <h1>Privacy Policy</h1>
-    <div class="date">Last updated: September 21, 2026</div>
-
-    <p>Welcome to <strong>Compress PDF & Image Tools</strong> ("we", "our", or "us"). We are committed to protecting your privacy and ensuring you have a secure experience when using our mobile application.</p>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <span class="pill">App Version 2.7</span>
+        <span><strong>App:</strong> Compress PDF &amp; Image Tools (PDF &amp; Image Compressor in KB)</span>
+        <span>•</span>
+        <span><strong>Package:</strong> com.aistudio.compresstools.app</span>
+        <span>•</span>
+        <span><strong>Last Updated:</strong> December 29, 2026</span>
+      </div>
+    </header>
 
     <div class="highlight">
-        <strong>Summary:</strong> All your files (PDFs, images, and documents) are processed <strong>100% locally on your device</strong>. We do NOT upload, collect, view, or store your documents or media on any external cloud server.
+      <strong>100% On-Device File Processing</strong>
+      Your PDFs, photos, file names, passwords, and extracted OCR text are processed strictly on your device and are never uploaded to our servers.
     </div>
 
-    <h2>1. Information We Do Not Collect</h2>
-    <p>We respect your sensitive data and personal privacy:</p>
-    <ul>
-        <li><strong>No Personal Accounts:</strong> You do not need to register, log in, or provide your name, phone number, or email to use the app.</li>
-        <li><strong>No File Uploads:</strong> When you compress a PDF or resize an image, all processing happens entirely offline inside your device's memory. Your files never leave your device.</li>
-    </ul>
+    <section>
+      <h2>1. Introduction</h2>
+      <p>
+        This Privacy Policy explains how <strong>Compress PDF &amp; Image Tools</strong>
+        (listed on Google Play as <strong>PDF &amp; Image Compressor in KB</strong>, package
+        <code>com.aistudio.compresstools.app</code>) handles information when you use our Android
+        application. We are committed to transparency and compliance with Google Play Developer
+        Policies.
+      </p>
+    </section>
 
-    <h2>2. Third-Party Services and Advertising (Google AdMob)</h2>
-    <p>The app displays advertisements powered by <strong>Google AdMob</strong> to support free access to all utility tools. Google AdMob may collect and process certain non-personally identifiable diagnostic and usage data in accordance with its privacy practices, including:</p>
-    <ul>
-        <li>Advertising IDs (e.g., Google Advertising ID / AAID)</li>
-        <li>Device identifiers, operating system version, and model</li>
-        <li>App performance metrics and crash logs</li>
-        <li>Coarse location data (IP address country/region level) for relevant ad delivery</li>
-    </ul>
-    <p>For more details on how Google uses data from apps, please read <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policies & Privacy Terms</a>.</p>
+    <section>
+      <h2>2. Zero Cloud File Processing</h2>
+      <p>
+        All document and image operations—including PDF compression, image compression and
+        resizing, format conversion (JPG/PNG/WEBP), PDF merge, PDF split, PDF signing, password
+        protection/unlocking, and OCR text extraction—run locally on your Android device.
+      </p>
+      <p>
+        Your processing history is stored locally on your device in an offline database and can
+        be cleared by you at any time inside the app.
+      </p>
+    </section>
 
-    <h2>3. Device Permissions Used</h2>
-    <p>The app requests the following minimal Android permissions strictly for functionality:</p>
-    <ul>
-        <li><strong>Read / Write Media & Storage:</strong> Required solely to let you choose documents or photos to compress/convert and save the resulting files back to your device storage. We utilize the Android Photo Picker and standard Storage Access Framework whenever available.</li>
-        <li><strong>Internet & Network State:</strong> Required exclusively for loading AdMob advertisements.</li>
-    </ul>
+    <section>
+      <h2>3. Information We Do NOT Collect</h2>
+      <p>We do <strong>not</strong> collect, upload, sell, or access:</p>
+      <ul>
+        <li>Your personal identity, name, or phone number</li>
+        <li>Contents of your PDFs, images, or other selected documents</li>
+        <li>File names, file paths, or storage folder contents</li>
+        <li>Extracted OCR text or passwords you set on PDFs</li>
+        <li>Contact lists, location data, or personal account credentials</li>
+      </ul>
+    </section>
 
-    <h2>4. Children's Privacy</h2>
-    <p>Our app does not knowingly collect any personal identifiable information from children under the age of 13. If you believe your child has provided us with personal information, please contact us immediately.</p>
+    <section>
+      <h2>4. Permissions &amp; Device Access</h2>
+      <ul>
+        <li>
+          <strong>Scoped File &amp; Photo Access:</strong> We use Android's Storage Access
+          Framework and Photo Picker so the app accesses only the specific files you choose.
+        </li>
+        <li>
+          <strong>Notifications (POST_NOTIFICATIONS):</strong> Optional permission used to send
+          app updates, tips, and announcements via Firebase Cloud Messaging (FCM). You can disable
+          notifications anytime in your device settings.
+        </li>
+        <li>
+          <strong>Vibration (Haptics):</strong> Used only for optional touch feedback and can be
+          turned off in app Settings.
+        </li>
+        <li>
+          <strong>Internet &amp; Network State:</strong> Used for Google Mobile Ads (AdMob),
+          Firebase Cloud Messaging (FCM), Firebase Remote Config (app settings &amp; update
+          prompts), and anonymous usage analytics via Google Analytics for Firebase.
+        </li>
+      </ul>
+    </section>
 
-    <h2>5. Security of Your Data</h2>
-    <p>Because your files are handled strictly within the local application sandbox on your device, your documents and photos cannot be accessed or intercepted by external parties.</p>
+    <section>
+      <h2>5. Third-Party Services &amp; Data Collected Automatically</h2>
+      <p>
+        To keep the app free, deliver notifications/updates, and understand app reliability, the
+        app uses the following Google services. Data sent by these SDKs is encrypted in transit.
+      </p>
+      <ul>
+        <li>
+          <strong>Google AdMob:</strong> Displays banner, interstitial, and optional rewarded
+          video ads. AdMob may collect device advertising identifiers, IP address, and ad
+          interaction data in accordance with Google's policies. Where required (such as EEA, UK,
+          and applicable US regions), consent is managed via Google's User Messaging Platform
+          (UMP), and you can update your choices anytime under
+          <em>Settings → Ad Privacy Settings</em>.
+          <br />
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            Google Privacy Policy
+          </a>
+          ·
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+            AdMob Data Disclosure
+          </a>
+        </li>
+        <li>
+          <strong>Google Analytics for Firebase:</strong> Collects anonymous app interaction
+          events (such as which tool was opened, completed, saved, or shared) along with basic
+          app/device identifiers to understand feature usage, stability, and performance. File
+          names, documents, photos, passwords, and OCR text are <strong>never</strong> sent to
+          Analytics.
+          <br />
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">
+            Firebase Privacy &amp; Security
+          </a>
+        </li>
+        <li>
+          <strong>Firebase Cloud Messaging (FCM) &amp; Firebase Remote Config:</strong> Used to
+          deliver notifications, update prompts, and remote app configuration flags using an
+          anonymous app instance token. No personal documents or files are uploaded.
+        </li>
+        <li>
+          <strong>Google ML Kit (On-Device OCR):</strong> Used locally for extracting text from
+          images without uploading your images to cloud servers.
+        </li>
+      </ul>
+    </section>
 
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.</p>
+    <section>
+      <h2>6. Data Retention, Deletion &amp; User Choices</h2>
+      <ul>
+        <li>
+          <strong>Local History &amp; Files:</strong> You can delete individual items or clear
+          your entire history inside the app at any time. Uninstalling the app also removes its
+          local data.
+        </li>
+        <li>
+          <strong>Ad &amp; Analytics Identifiers:</strong> You can reset or delete your Android
+          Advertising ID anytime via your device's <em>Settings → Google → Ads</em>.
+        </li>
+        <li>
+          <strong>Privacy Consent:</strong> Users in eligible regions can revisit ad privacy
+          choices via <em>Settings → Ad Privacy Settings</em> inside the app.
+        </li>
+        <li>
+          <strong>Notifications:</strong> You can turn off notifications anytime in Android
+          system settings.
+        </li>
+      </ul>
+    </section>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions or suggestions regarding our Privacy Policy, feel free to contact us at:</p>
-    <p><strong>Email:</strong> <a href="mailto:ranuprakash2000@gmail.com">ranuprakash2000@gmail.com</a></p>
-</div>
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>
+        This app is not directed to children under 13 (or the applicable age in your region),
+        and we do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates or legal
+        requirements. Any changes will be posted on this page with an updated "Last Updated" date.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions, privacy inquiries, or feedback regarding this Privacy Policy
+        or our app, please contact us:
+      </p>
+      <div class="contact-box">
+        <strong>Developer Email:</strong>
+        <a href="mailto:ranuprakash2000@gmail.com">ranuprakash2000@gmail.com</a>
+        <br />
+        You can also reach us directly inside the app via <em>Settings → Send Feedback</em>.
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Compress PDF &amp; Image Tools. All rights reserved.
+    </footer>
+  </div>
 </body>
 </html>
